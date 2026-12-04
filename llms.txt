@@ -1,0 +1,24 @@
+# Quantum Syndrome Covering Radius
+
+> Exact one-round quantum recovery for a fixed odd repetition code under a hidden common overrotation. The small-angle power is governed by the covering radius of the ordinary parity checks that are irreversibly recorded.
+
+## Start here
+
+- [Overview](README.md) gives the main statements, scope, and routes.
+- [Science guide](science/README.md) links the model, theorem, implementation, and extensions.
+
+## Scientific account
+
+- [Model](science/model.md) specifies information access, fixed encoder, and the two recovery metrics.
+- [Recovery](science/recovery.md) derives exact optimal error from branch coherence and gives the bounded-width forest construction.
+- [Check layouts](science/check-layouts.md) derives the covering-radius law, leading coefficient, matched-rank examples, and Hamming-block design.
+- [Mixed noise](science/mixed-noise.md) gives the discrimination reduction, general-length bounds, and exact three-site crossover.
+- [Related work](references/RELATED_WORK.md) attributes the recovery, repetition-code, and check-design ingredients.
+
+## Learning and verification
+
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) translates the mathematical tools into the check-readout model.
+- [Thirty milestones](learning/MILESTONES.md) provide a sequenced learning route.
+- [Verification](verification/README.md) reproduces the finite matrix and layout comparisons with Python and NumPy.
+
+The asymptotic statements use fixed odd block length unless specified. The ordinary readout records fixed Z-parity outcomes. A subsequent collective gauge measurement remains available. Gate costs apply to the explicit bounded-width construction with ideal all-to-all control.
