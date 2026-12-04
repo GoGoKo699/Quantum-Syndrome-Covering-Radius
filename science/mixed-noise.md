@@ -29,7 +29,10 @@ The branchwise trace norm converse and spectral-sign recovery from the ideal mod
 Let $`T_n(p)`$ be the upper binomial tail strictly above n/2.
 
 ```math
-p_{\mathrm{eff}}=q+(1-2q)\sin^2\theta,\qquad
+p_{\mathrm{eff}}=q+(1-2q)\sin^2\theta.
+```
+
+```math
 \max\{\varepsilon_H(\theta,0),T_n(q)\}
 \le \varepsilon_H(\theta,q)
 \le \min\{\varepsilon_H(\theta,0)+1-(1-q)^n,\ T_n(p_{\mathrm{eff}})\}.
