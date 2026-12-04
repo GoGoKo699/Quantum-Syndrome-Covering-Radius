@@ -13,7 +13,7 @@ Write $`c=\cos\theta`$, $`s=\sin\theta`$ and $`f_h(x)=c^{n-|x|}(-ihs)^{|x|}`$. F
 \qquad (Hx=y,\quad |x|\text{ even}).
 ```
 
-The first term is real and independent of $`h`$. The second is imaginary and changes sign with $`h`$. Define real vectors $`u_y(x)=f_{+1}(x)`$ and $`v_y(x)=\operatorname{Im} f_{+1}(\bar x)`$. The gauge vector is $`\psi_{h,\lambda,y}=u_y+i h\lambda v_y`$. Its squared norm is
+The first term is real and independent of $`h`$. The second is imaginary and changes sign with $`h`$. Define real vectors $`u_y(x)=f_{+1}(x)`$ and $`v_y(x)=\mathrm{Im} f_{+1}(\bar x)`$. The gauge vector is $`\psi_{h,\lambda,y}=u_y+i h\lambda v_y`$. Its squared norm is
 
 ```math
 \|u_y\|^2+\|v_y\|^2

@@ -72,7 +72,7 @@ the equivalent complementary-state calculation.
 
 The two terms in the rank-two calculation overlap with the same magnitude
 in every branch. In the project's notation $`a=2^{-r}\sin^n(2\theta)`$
-for $`0\le\theta\le\pi/4`$ and $`r=\operatorname{rank}H`$. Consequently
+for $`0\le\theta\le\pi/4`$ and $`r=\mathrm{rank}H`$. Consequently
 $`\lVert M_y\rVert_1=\sqrt{p_y^2-a^2}`$. Summing over all branches gives the
 optimal error
 

@@ -36,7 +36,7 @@ The target channel on the output qubit is the identity. Write $`\Phi`$ for the n
 
 ```math
 e_{\mathrm{Bell}}(\mathcal C)
-  =1-\operatorname{Tr}\bigl[\Phi(\mathrm{id}\otimes\mathcal C)(\Phi)\bigr],
+  =1-\mathrm{Tr}\bigl[\Phi(\mathrm{id}\otimes\mathcal C)(\Phi)\bigr],
 \qquad
 e_\diamond(\mathcal C)=\frac12\|\mathcal C-\mathrm{id}\|_\diamond ,
 \qquad \mathcal C=\mathcal R\circ\mathcal N_H.

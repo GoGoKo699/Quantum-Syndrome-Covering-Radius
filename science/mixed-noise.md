@@ -7,7 +7,7 @@ Keep the [fixed repetition encoding and even parity checks](model.md). Add indep
 Let $`\rho_0`$ and $`\rho_1`$ be the noisy output states for the two computational-basis codewords. Write $`\mathcal D_H`$ for pinching in the ordinary check sectors.
 
 ```math
-\tau_h=e^{-ih\theta X}\operatorname{diag}(1-q,q)e^{ih\theta X},
+\tau_h=e^{-ih\theta X}\mathrm{diag}(1-q,q)e^{ih\theta X},
 \qquad
 \rho_0=\tfrac12(\tau_+^{\otimes n}+\tau_-^{\otimes n}),
 \qquad
