@@ -7,6 +7,7 @@ How much protection remains after recording some of a repetition code’s stabil
 | What noise and recovery operations does the result cover? | [Fixed encoding, drift and parity readout](model.md) |
 | How can the receiver attain the exact error for every allowed check matrix? | [Optimal recovery and bounded-width implementation](recovery.md) |
 | Which layouts preserve the strongest small-angle protection? | [Covering radius, pair geometry and Hamming blocks](check-layouts.md) |
+| How do the five-site layouts compare under repeated feedback? | [Repeated rounds with a fixed hidden sign](check-layouts.md#repeated-rounds-with-a-fixed-hidden-sign) |
 | How do independent bit flips change the guarantee? | [Mixed-noise bounds and the three-site crossover](mixed-noise.md) |
 | Which ideas are inherited from earlier work? | [Related work](../references/RELATED_WORK.md) |
 | Which finite comparisons can be reproduced? | [Verification](../verification/README.md) |
