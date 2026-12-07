@@ -116,6 +116,10 @@ covering radii are 1 and 2, so their error orders are $`\theta^8`$ and
 $`\theta^6`$. The [layout analysis](../science/check-layouts.md) extends
 this computation to pair-check graphs and to higher-weight parities.
 
+## Keep the sign fixed across rounds
+
+For a repeated memory, keep the two signed instruments before averaging the sign. Their branch probabilities can agree while the residual logical phases differ. In the disjoint layout the canonical spectral measurement cancels the leading drift. Retaining one gauge bit and choosing the measurement from the tracked phase yields an $`O(u^4)`$ long-time Bell infidelity under Pauli feedback. Compare this with the adjacent layout’s $`O(u^6)`$ order in the [five-site comparison](../science/check-layouts.md#repeated-rounds-with-a-fixed-hidden-sign). Watrous’s sections on instruments and state discrimination also explain how a different, joint logical–gauge decoder can learn the fixed sign from the stored block. [Repeated-round proof and calculations](https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/main/science/partial-check-feedback.md)
+
 ## What this model lets you conclude
 
 - The exponent belongs to a fixed odd repetition block, the common

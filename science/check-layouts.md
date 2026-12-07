@@ -70,6 +70,20 @@ For the lower bound on $`R`$, in every component choose a relative pattern of we
 
 At a fixed pair-check rank $`r`$, the smallest covering radius is $`\lceil r/2\rceil`$. Indeed, each component contributes at least $`(b_j-1)/2`$, and a single component of size $`r+1`$ with all other sites isolated attains the rounded bound.
 
+## Repeated rounds with a fixed hidden sign
+
+Re-encode the five-site block after each of $`T`$ noise rounds with a common fixed fair sign and known small magnitude $`u=\theta`$. Retain one logical qubit and the classical records between rounds. With causal Pauli frames and a terminal Pauli, the [repeated-round analysis](https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/main/science/partial-check-feedback.md) gives these all-trial Bell infidelities. Each partial layout records two ordinary bits per round. The full syndrome records four bits and has no gauge bit.
+
+| Gauge record and measurement | Adjacent | Disjoint | Full record |
+|---|---:|---:|---:|
+| Canonical gauge outcome hidden | $`\Theta(\min\{1,Tu^{10}+\min\{Tu^8,u^6\}\})`$ | $`\Theta(\min\{Tu^6,1\})`$ | $`\Theta(\min\{Tu^6,u^2\})`$ |
+| Canonical gauge bit revealed | $`\Theta(\min\{Tu^8,u^6\})`$ | $`\Theta(\min\{Tu^6,1\})`$ | $`\Theta(\min\{Tu^6,u^2\})`$ |
+| Adaptive gauge measurement with one revealed bit | $`\Theta(\min\{Tu^8,u^6\})`$ | $`\Theta(\min\{Tu^6,u^4\})`$ | $`\Theta(\min\{Tu^6,u^2\})`$ |
+
+The canonical decoder uses the spectral measurement of the one-round coherence operator. Its leading mean phase cancels in the disjoint layout. Discarding the gauge bit also causes coherence contraction, with a mean single-round modulus deficit of order $`u^{10}`$ for both partial layouts. In disjoint sector $`y=10`$, a fixed binary measurement with one vector proportional to $`v_y-u\,u_y`$ restores an order-$`u^5`$ mean phase and gives $`\Theta(\min\{Tu^6,u^2\})`$ with the extra bit and causal feedback. The adaptive measurement in the table uses the tracked phase to choose the gauge basis.
+
+The [same analysis](https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/main/science/partial-check-feedback.md) treats joint logical–gauge recovery with a final calibrated logical rotation. An outcome from the stored block itself can identify the hidden sign, giving a further exponential suppression at long times for the partial layouts.
+
 ## Higher-weight checks
 
 For a rank-$`r`$ matrix with positive rank, radius one holds exactly when every nonzero $`r`$-bit syndrome occurs as a column. This is the requirement that each nonzero coset has a weight-one representative. More generally, counting all errors of weight at most the covering radius gives the necessary bound

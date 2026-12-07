@@ -328,9 +328,9 @@ The [Watrous bridge](WATROUS_BRIDGE.md) gives the verified source and notation. 
 
 **Prerequisites.** [M24](#m24-the-covering-radius-theorem), [M25](#m25-pair-checks-and-connected-components).
 
-**Conceptual connection.** A shared site produces a two-bit syndrome from a single flip. In the disjoint layout that syndrome requires two flips, lowering the exponent from 8 to 6.
+**Conceptual connection.** A shared site produces a two-bit syndrome from a single flip. In the disjoint layout that syndrome requires two flips, lowering the exponent from 8 to 6. For repeated storage under a fixed hidden sign, compare the canonical phase drift and the effect of retaining one extra gauge bit in the same two layouts.
 
-**Canonical sources.** [Watrous bridge](WATROUS_BRIDGE.md) · [Check-layout theorems](../science/check-layouts.md) · [Verifier guide and reproductions](../verification/README.md)
+**Canonical sources.** [Watrous bridge](WATROUS_BRIDGE.md) · [Check-layout theorems](../science/check-layouts.md) · [Verifier guide and reproductions](../verification/README.md) · [Repeated-round comparison](../science/check-layouts.md#repeated-rounds-with-a-fixed-hidden-sign)
 
 ### M27 Higher-weight checks and syndrome coverage
 

@@ -22,6 +22,8 @@ Here $`R(\ker H)`$ is the largest minimum error weight among the check outcomes.
 
 Pair-check graphs reduce the covering radius to their connected-component sizes. Weight-four Hamming checks achieve a larger exponent than any pair-check graph of the same rank in the stated block construction. These comparisons keep the prescribed measurement interface explicit.
 
+For repeated storage under one fixed hidden sign, the disjoint layout’s canonical decoder cancels the leading logical drift even when the gauge bit is available. A different gauge measurement restores feedback control. The [five-site repeated-round comparison](science/check-layouts.md#repeated-rounds-with-a-fixed-hidden-sign) gives the error orders with each record and links to the [proof and finite checks](https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/main/science/partial-check-feedback.md).
+
 ## Run the recovery
 
 1. **Encode and read the prescribed checks.** Encode one qubit in n odd carriers. After the common rotation, record the chosen even-parity syndromes and keep the remaining physical state.
